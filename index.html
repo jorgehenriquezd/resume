@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jorge Henriquez - Senior Full Stack Developer</title>
+    <style>
+        /* Harvard Style CV */
+        @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+Pro:wght@300;400;600&display=swap');
+        
+        :root {
+            --primary-color: #1a1a1a;
+            --secondary-color: #333;
+            --accent-color: #800000;
+            --light-color: #f8f8f8;
+            --border-color: #e0e0e0;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            line-height: 1.6;
+            color: var(--primary-color);
+            background-color: #fff;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20mm;
+            font-size: 11pt;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Libre Baskerville', serif;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        
+        h1 {
+            font-size: 18pt;
+            color: var(--accent-color);
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        h2 {
+            font-size: 13pt;
+            color: var(--accent-color);
+            margin-top: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 0.25rem;
+        }
+        
+        h3 {
+            font-size: 11pt;
+            margin-top: 1rem;
+        }
+        
+        p {
+            margin-bottom: 0.75rem;
+            text-align: justify;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 2rem;
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 1rem;
+        }
+        
+        .name {
+            font-size: 22pt;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+            color: var(--primary-color);
+        }
+        
+        .title {
+            font-size: 13pt;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--secondary-color);
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+            font-size: 10pt;
+        }
+        
+        .section {
+            margin-bottom: 1.5rem;
+        }
+        
+        .item {
+            margin-bottom: 1rem;
+        }
+        
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 0.25rem;
+        }
+        
+        .item-title {
+            font-weight: 600;
+        }
+        
+        .item-subtitle {
+            font-style: italic;
+            margin-bottom: 0.25rem;
+        }
+        
+        .date {
+            font-style: italic;
+            color: var(--secondary-color);
+        }
+        
+        ul {
+            margin-left: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        li {
+            margin-bottom: 0.25rem;
+        }
+        
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+        
+        .skill-tag {
+            background-color: var(--light-color);
+            padding: 0.25rem 0.5rem;
+            border-radius: 3px;
+            font-size: 9pt;
+            border: 1px solid var(--border-color);
+        }
+        
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        
+        .project-card {
+            border: 1px solid var(--border-color);
+            padding: 1rem;
+            border-radius: 5px;
+        }
+        
+        .project-title {
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--accent-color);
+        }
+        
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.25rem;
+            margin-top: 0.5rem;
+        }
+        
+        .tech-tag {
+            background-color: var(--light-color);
+            padding: 0.15rem 0.35rem;
+            border-radius: 3px;
+            font-size: 8pt;
+            border: 1px solid var(--border-color);
+        }
+        
+        @media print {
+            body {
+                padding: 15mm;
+                font-size: 10pt;
+            }
+            
+            .page-break {
+                page-break-before: always;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="name">Jorge Henriquez</div>
+        <div class="title">Senior Full Stack Developer</div>
+        <div class="contact-info">
+            <span>jorgehenriquez1711@gmail.com</span>
+            <span>www.linkedin.com/in/jorge-henriquez-dev</span>
+            <span>Venezuela</span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h1>Professional Summary</h1>
+        <p>
+            Senior Full Stack Developer with extensive experience in the JavaScript ecosystem, specializing in creating and deploying high-performance web and mobile applications. 
+            My expertise spans the entire development lifecycle, from conception and architecture to production deployment and publication in app stores (PlayStore & AppStore).
+        </p>
+    </div>
+
+    <div class="section">
+        <h1>Technical Expertise</h1>
+        
+        <h2>Frontend & Mobile Development</h2>
+        <p>Development of dynamic and scalable user interfaces with React, Angular, Next.js and cross-platform native applications with React Native or Ionic.</p>
+        
+        <h2>Backend Development</h2>
+        <p>Building robust APIs, services and microservices using Node.js.</p>
+        
+        <h2>Deployment & DevOps</h2>
+        <p>Practical experience in cloud deployments (AWS Lightsail), serverless platforms (Vercel) and Backend-as-a-Service management (Firebase, Supabase). Successful management of the complete publication process in PlayStore and AppStore.</p>
+        
+        <h2>Technical Skills</h2>
+        <div class="skills">
+            <span class="skill-tag">JavaScript/TypeScript</span>
+            <span class="skill-tag">React</span>
+            <span class="skill-tag">React Native</span>
+            <span class="skill-tag">Next.js</span>
+            <span class="skill-tag">Angular</span>
+            <span class="skill-tag">Ionic</span>
+            <span class="skill-tag">Capacitor</span>
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Firebase</span>
+            <span class="skill-tag">Supabase</span>
+            <span class="skill-tag">MySQL</span>
+            <span class="skill-tag">PHP</span>
+            <span class="skill-tag">AWS Lightsail</span>
+            <span class="skill-tag">Vercel</span>
+            <span class="skill-tag">PlayStore Deployment</span>
+            <span class="skill-tag">AppStore Deployment</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">PayPal API</span>
+            <span class="skill-tag">Stripe</span>
+            <span class="skill-tag">Git</span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h1>Professional Experience</h1>
+        
+        <div class="item">
+            <div class="item-header">
+                <div class="item-title">Freelance Full Stack Developer</div>
+                <div class="date">2020 - Present</div>
+            </div>
+            <div class="item-subtitle">Various Clients & Personal Projects</div>
+            <ul>
+                <li>Led frontend development for multiple mobile applications using Ionic, Angular, and Capacitor</li>
+                <li>Developed full-stack solutions with React, Next.js, and Firebase for web applications</li>
+                <li>Managed complete app development lifecycle from conception to deployment on PlayStore and AppStore</li>
+                <li>Mentored junior developers and established coding best practices in development teams</li>
+                <li>Integrated various payment gateways including PayPal and Stripe</li>
+                <li>Created and maintained technical documentation for projects</li>
+            </ul>
+        </div>
+        
+        <div class="item">
+            <div class="item-header">
+                <div class="item-title">Web/Mobile Developer</div>
+                <div class="date">May 2022 - May 2023</div>
+            </div>
+            <div class="item-subtitle">Grupo AVALON, Venezuela</div>
+            <ul>
+                <li>Performed daily tasks focused on frontend development using Ionic & Angular</li>
+                <li>Developed and maintained mobile applications for various business needs</li>
+                <li>Collaborated with cross-functional teams to deliver high-quality software solutions</li>
+            </ul>
+        </div>
+        
+        <div class="item">
+            <div class="item-header">
+                <div class="item-title">Web/Mobile Developer</div>
+                <div class="date">April 2020 - February 2022</div>
+            </div>
+            <div class="item-subtitle">Cobrex: Tecnología y Criptoactivos, Miranda, Venezuela</div>
+            <ul>
+                <li>Designed intuitive user interfaces for mobile applications</li>
+                <li>Developed scalable mobile applications using Ionic, Angular and Native Android</li>
+                <li>Integrated and consumed REST APIs for data management</li>
+                <li>Managed deployment processes to PlayStore</li>
+            </ul>
+        </div>
+        
+        <div class="item">
+            <div class="item-header">
+                <div class="item-title">Web Developer</div>
+                <div class="date">October 2017 - December 2018</div>
+            </div>
+            <div class="item-subtitle">Contraloria del Estado Miranda, Miranda, Venezuela</div>
+            <ul>
+                <li>Developed informative websites using HTML, CSS, JavaScript, PHP and MySQL</li>
+                <li>Created a web application to manage the employment history of the institution's employees</li>
+                <li>Maintained and updated existing web applications</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h1>Notable Projects</h1>
+        
+        <h2>Client Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-title">Golf People & BodyCount</div>
+                <div class="item-subtitle">Digitalmente Studio</div>
+                <p>Led frontend development for Golf People (Ionic, Angular, Capacitor) and created BodyCount from scratch (React Native, Expo, Firebase).</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Ionic</span>
+                    <span class="tech-tag">Angular</span>
+                    <span class="tech-tag">Capacitor</span>
+                    <span class="tech-tag">React Native</span>
+                    <span class="tech-tag">Expo</span>
+                    <span class="tech-tag">Firebase</span>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-title">Easy Gas & Easy Gas Repartidor</div>
+                <div class="item-subtitle">Gimalca</div>
+                <p>Maintained and improved two mobile applications for gas delivery services, focusing on bug fixes and new feature implementation.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Ionic</span>
+                    <span class="tech-tag">Angular</span>
+                    <span class="tech-tag">Capacitor</span>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-title">BClinic & Selva App</div>
+                <div class="item-subtitle">Steam Solutions</div>
+                <p>Led frontend development from scratch for BClinic medical management app and Selva App ecommerce platform.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Ionic</span>
+                    <span class="tech-tag">Angular</span>
+                    <span class="tech-tag">Capacitor</span>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-title">La Rosaliera</div>
+                <div class="item-subtitle">Epic Technology</div>
+                <p>Led frontend development for a multi-platform meat products ecommerce system with mobile app and web store.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Ionic</span>
+                    <span class="tech-tag">Angular</span>
+                    <span class="tech-tag">Capacitor</span>
+                </div>
+            </div>
+        </div>
+        
+        <h2>Personal Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <div class="project-title">Yorch Dev | Tutorials</div>
+                <p>Educational platform with organized web/mobile development tutorials, YouTube API integration, and premium content with payment systems.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Next.js</span>
+                    <span class="tech-tag">Firebase</span>
+                    <span class="tech-tag">YouTube API</span>
+                    <span class="tech-tag">PayPal API</span>
+                    <span class="tech-tag">Binance API</span>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-title">Digital Ecommerce</div>
+                <p>Marketplace for selling source code of web/mobile projects with shopping cart and PayPal payment gateway.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Next.js</span>
+                    <span class="tech-tag">Firebase</span>
+                    <span class="tech-tag">PayPal API</span>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-title">App Quoter</div>
+                <p>Interactive tool for generating mobile app development quotes with PDF export functionality.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Next.js</span>
+                </div>
+            </div>
+            
+            <div class="project-card">
+                <div class="project-title">Online Mentoring</div>
+                <p>Platform for scheduling and paying for personalized 1:1 development mentoring sessions.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Next.js</span>
+                    <span class="tech-tag">Firebase</span>
+                    <span class="tech-tag">PayPal API</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h1>Education & Certifications</h1>
+        
+        <div class="item">
+            <div class="item-header">
+                <div class="item-title">Técnico Superior, Informática</div>
+                <div class="date">2016 - 2019</div>
+            </div>
+            <div class="item-subtitle">IUTA Extension Altos Mirandinos</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h1>Languages</h1>
+        <p>English (Full Professional Proficiency) | Spanish (Native or Bilingual Proficiency)</p>
+    </div>
+
+    <div class="section">
+        <h1>Educational Content</h1>
+        <p>
+            All these skills have allowed me to dedicate myself to creating courses and tutorials for learning web & mobile development, 
+            which I publish on my <a href="https://www.youtube.com/@yorch_dev" target="_blank">YouTube channel</a>.
+        </p>
+    </div>
+</body>
+</html>
